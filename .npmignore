@@ -1,0 +1,27 @@
+# Source & dev files
+src/
+tests/
+examples/
+.github/
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+eslint.config.js
+.gitignore
+.npmignore
+
+# Tests and Coverage
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment & Editor
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/

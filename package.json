@@ -1,0 +1,79 @@
+{
+  "name": "@api-guardians/express-api-shield",
+  "version": "1.0.0",
+  "description": "Lightweight Express middleware for request IDs, Zod validation, structured errors, and role authorization.",
+  "keywords": [
+    "express",
+    "middleware",
+    "zod",
+    "validation",
+    "error-handler",
+    "request-id",
+    "authorization",
+    "rbac",
+    "typescript",
+    "api-shield"
+  ],
+  "author": "API Guardians",
+  "license": "MIT",
+  "repository": {
+  "type": "git",
+  "url": "git+https://github.com/ishikajain-234/express-api-shield.git"
+},
+"bugs": {
+  "url": "https://github.com/ishikajain-234/express-api-shield/issues"
+},
+"homepage": "https://github.com/ishikajain-234/express-api-shield#readme",
+  "sideEffects": false,
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "prepublishOnly": "npm run build && npm run lint && npm run test",
+    "pack:check": "npm pack --dry-run",
+    "example": "tsx examples/basic-express-app.ts"
+  },
+  "peerDependencies": {
+    "express": "^4.18.0 || ^5.0.0",
+    "zod": "^3.20.0"
+  },
+  "peerDependenciesMeta": {
+    "express": {
+      "optional": false
+    },
+    "zod": {
+      "optional": false
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.3",
+    "@types/supertest": "^7.2.1",
+    "eslint": "^10.11.0",
+    "supertest": "^7.3.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.70.1",
+    "vitest": "^5.0.2"
+  }
+}
