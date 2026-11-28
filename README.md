@@ -13,7 +13,9 @@
 ## 1. Project Title and Description
 
 **`@api-guardians/express-api-shield`** is a production-grade, zero-bloat middleware suite designed for modern Express.js APIs built with TypeScript. It provides the essential perimeter defenses and operational observability tools every API needs: unique correlation IDs, declarative runtime schema validation, structured error hierarchies, unified error handling, 404 route capture, and role-based access control.
-
+![npm downloads](https://img.shields.io/npm/dm/@api-guardians/express-api-shield)
+![npm version](https://img.shields.io/npm/v/@api-guardians/express-api-shield)
+![License](https://img.shields.io/npm/l/@api-guardians/express-api-shield)
 ---
 
 ## 2. Why This Package Exists / Problem Solved
