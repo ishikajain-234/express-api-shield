@@ -84,6 +84,28 @@ export class ApiError extends Error {
   }
 
   /**
+   * Convenience factory for 409 Conflict errors.
+   */
+  static conflict(
+    message: string = 'Conflict',
+    details?: unknown,
+    code: string = 'CONFLICT'
+  ): ApiError {
+    return new ApiError(409, code, message, details, true);
+  }
+
+  /**
+   * Convenience factory for 429 Too Many Requests errors.
+   */
+  static tooManyRequests(
+    message: string = 'Too Many Requests',
+    details?: unknown,
+    code: string = 'RATE_LIMIT_EXCEEDED'
+  ): ApiError {
+    return new ApiError(429, code, message, details, true);
+  }
+
+  /**
    * Convenience factory for 500 Internal Server Error errors.
    */
   static internal(
